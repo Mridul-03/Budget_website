@@ -1,0 +1,6 @@
+<div [class.outerBox] = "entry.active" [class.secondBox] = "!entry.active" (click)="onClick()">
+    <p style="margin-left: 8px;">{{entry.title}}</p>
+    <div [class.innerBox] = "entry.active" [class.thirdBox] = "!entry.active">
+     <p>{{entry.amount}}</p>
+    </div>
+</div>

@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#myHeader
+{
+  height: 60px;
+  background: linear-gradient(75deg , rgb(214 , 180 , 247) , rgb(173 , 203 , 231));
+  text-align: center; 
+}
+
+#myCounter
+{
+    height: 200px;
+    background-color: #050A30;
+}
+
+#Box{
+
+   display: flex;
+   flex-direction: row;
+   justify-content: start; 
+   align-self: start;
+}

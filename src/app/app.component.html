@@ -1,0 +1,33 @@
+<header>
+  <div id="myHeader">
+    <p style="padding: 18px;"><b>BUDGET CALCULATOR</b></p>
+  </div>
+
+  <div id="myCounter">
+   
+    <p style="font-size: 80px; color: white; text-align: center;">{{value}}</p>
+
+  </div>
+</header>
+
+<main>
+
+  <app-valuetaker (EntryGiven)="inputValue($event)"></app-valuetaker>
+  
+  <div id="Box"> 
+  <div style="display: inline-block; margin-left: 200px; margin-top: 60px; text-align: center;">
+   <p style="color: green;"><b>INCOME</b></p>
+    <ul *ngFor = "let entry of INCOME">
+     <app-valueshow [entry] = "entry" ></app-valueshow>
+    </ul>
+  </div>
+
+  <div style="display: inline-block; margin-left: 300px; margin-top: 60px; text-align: center;">
+    <p style="color: orange;"><b>EXPENSES</b></p>
+     <ul *ngFor = "let entry of EXPENSES">
+      <app-valueshow [entry] = "entry" ></app-valueshow>
+     </ul>
+   </div>
+
+  </div>
+</main>
